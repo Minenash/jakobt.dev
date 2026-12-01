@@ -1,0 +1,2684 @@
+[
+  {
+    "source": "SIL",
+    "short": "afh",
+    "name": "Afrihili"
+  },
+  {
+    "source": "SIL",
+    "short": "avk",
+    "name": "Kotava",
+    "date": "2008-01-14"
+  },
+  {
+    "source": "SIL",
+    "short": "bzt",
+    "name": "Brithenig"
+  },
+  {
+    "source": "SIL",
+    "short": "dmf",
+    "long": "art-x-medefaid",
+    "name": "Medefaidrin",
+    "author": "Michael Ukpong & Akpan Akpan Udofia",
+    "date": "2020-01-23",
+    "clcr": "qme",
+    "withdrawn": "2022-06-04",
+    "clcrAdded": "2017-01-05"
+  },
+  {
+    "source": "SIL",
+    "short": "dws",
+    "name": "Dutton World Speedwords"
+  },
+  {
+    "source": "SIL",
+    "short": "epo",
+    "name": "Esperanto"
+  },
+  {
+    "source": "SIL",
+    "short": "ido",
+    "name": "Ido"
+  },
+  {
+    "source": "SIL",
+    "short": "igs",
+    "name": "Interglossa"
+  },
+  {
+    "source": "SIL",
+    "short": "ile",
+    "name": "Interlingue (Occidental)"
+  },
+  {
+    "source": "SIL",
+    "short": "ina",
+    "name": "Interlingua"
+  },
+  {
+    "source": "SIL",
+    "short": "isv",
+    "long": "art-x-interslv",
+    "name": "Interslavic",
+    "author": "Juraj Križanić",
+    "date": "2024-04-03",
+    "clcr": "qis",
+    "withdrawn": "2024-04-03",
+    "clcrAdded": "2015-03-15"
+  },
+  {
+    "source": "SIL",
+    "short": "jbo",
+    "name": "Lojban"
+  },
+  {
+    "source": "SIL",
+    "short": "ldn",
+    "name": "Láadan"
+  },
+  {
+    "source": "SIL",
+    "short": "lfn",
+    "name": "Lingua Franca Nova",
+    "date": "2008-01-14"
+  },
+  {
+    "source": "SIL",
+    "short": "neu",
+    "name": "Neo",
+    "date": "2012-02-03"
+  },
+  {
+    "source": "SIL",
+    "short": "nov",
+    "name": "Novial"
+  },
+  {
+    "source": "SIL",
+    "short": "qya",
+    "name": "Quenya"
+  },
+  {
+    "source": "SIL",
+    "short": "rmv",
+    "name": "Romanova"
+  },
+  {
+    "source": "SIL",
+    "short": "sjn",
+    "name": "Sindarin"
+  },
+  {
+    "source": "SIL",
+    "short": "tlh",
+    "name": "Klingon"
+  },
+  {
+    "source": "SIL",
+    "short": "tok",
+    "long": "art-x-tokipona",
+    "name": "Toki Pona",
+    "author": "Sonja Lang",
+    "date": "2022-01-20",
+    "clcr": "qtk",
+    "withdrawn": "2022-01-31",
+    "clcrAdded": "2010-01-21"
+  },
+  {
+    "source": "SIL",
+    "short": "tzl",
+    "name": "Talossan",
+    "date": "2013-01-23"
+  },
+  {
+    "source": "SIL",
+    "short": "vol",
+    "name": "Volapük"
+  },
+  {
+    "source": "SIL",
+    "short": "zba",
+    "long": "art-x-balaibal",
+    "name": "Balaibalan",
+    "author": "Fazlallah Astarabadi or Muhyî-i Gülşenî",
+    "date": "2020-01-23",
+    "clcr": "qba",
+    "withdrawn": "2022-01-31",
+    "clcrAdded": "2015-03-15"
+  },
+  {
+    "source": "SIL",
+    "short": "zbl",
+    "name": "Blissymbols"
+  },
+  {
+    "source": "CLCR",
+    "short": "qaa",
+    "long": "art-x-aaen",
+    "name": "ʾÅa̩en",
+    "url": "http://linguifex.com/wiki/%CA%BE%C3%85a%CC%A9en",
+    "author": "B. Gian James",
+    "date": "2013-10-27"
+  },
+  {
+    "source": "CLCR",
+    "short": "qab",
+    "long": "art-x-albakiye",
+    "name": "Al Bakiyye",
+    "url": "http://artlitartinglang.rastgelelik.com",
+    "author": "Mevlüt Baki Tapan",
+    "date": "2019-10-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qac",
+    "long": "art-x-achiyitq",
+    "name": "Achiyitqan",
+    "url": "http://conworkshop.info/view_language.php?l=ACY",
+    "author": "Sev Halverson",
+    "date": "2015-03-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qad",
+    "long": "art-x-ardlang",
+    "name": "Ardlang",
+    "url": "http://www.frathwiki.com/Ardlang",
+    "author": "Elia Ansaloni",
+    "date": "2014-09-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qae",
+    "long": "art-x-aelis",
+    "name": "Ælis",
+    "url": "http://conlang.wikia.com/wiki/%C3%86lis",
+    "author": "Frederic Gesell",
+    "date": "2015-01-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qaf",
+    "long": "art-x-qafesona",
+    "name": "Qafesona",
+    "url": "https://linguifex.com/wiki/Qafesona",
+    "author": "Pá mamūnám ontā́ bán",
+    "date": "2018-12-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qag",
+    "long": "art-x-atlantea",
+    "name": "Atlantean",
+    "url": "http://en.wikipedia.org/wiki/Atlantean_language",
+    "author": "Marc Okrand",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qah",
+    "long": "art-x-ayortha",
+    "name": "Ayorthaian",
+    "url": "https://www.kreativekorp.com/miscpages/ella/",
+    "author": "Gail Carson Levine",
+    "date": "2018-11-09"
+  },
+  {
+    "source": "CLCR",
+    "short": "qai",
+    "long": "art-x-auii",
+    "name": "aUI",
+    "url": "http://en.wikipedia.org/wiki/AUI_(constructed_language)",
+    "author": "W. John Weilgart",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qaj",
+    "long": "art-x-adjuvilo",
+    "name": "Adjuvilo",
+    "url": "https://en.wikipedia.org/wiki/Adjuvilo",
+    "author": "Claudius Colas",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qak",
+    "long": "art-x-kesh",
+    "name": "Kesh",
+    "url": "https://en.wikipedia.org/wiki/Always_Coming_Home",
+    "author": "Ursula K. Le Guin",
+    "date": "2019-03-20"
+  },
+  {
+    "source": "CLCR",
+    "short": "qal",
+    "long": "art-x-alfinu",
+    "name": "Alfinu",
+    "url": "http://linguifex.com/wiki/Alfinu",
+    "author": "Andrej Schütz",
+    "date": "2014-02-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qam",
+    "long": "art-x-amarie",
+    "name": "Amarie",
+    "url": "http://amarese.weebly.com",
+    "author": "Even Dybevik",
+    "date": "2014-11-07"
+  },
+  {
+    "source": "CLCR",
+    "short": "qan",
+    "long": "art-x-atlaans",
+    "name": "Atlaans",
+    "url": "http://atlan.wikia.com/",
+    "author": "Rolf Weimar",
+    "date": "2015-01-09"
+  },
+  {
+    "source": "CLCR",
+    "short": "qao",
+    "long": "art-x-angos",
+    "name": "Angos",
+    "url": "http://angoslanguage.wikispaces.com/",
+    "author": "Ben Wood",
+    "date": "2014-02-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qap",
+    "long": "art-x-asapili",
+    "name": "Asa'pili",
+    "url": "https://en.wikipedia.org/wiki/Asa%27pili",
+    "author": "Hans Widmer",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qar",
+    "long": "art-x-ammaniar",
+    "name": "ámman îar",
+    "url": "http://graywizard.conlang.org/amman_iar.htm",
+    "author": "David Bell",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qas",
+    "long": "art-x-ashaille",
+    "name": "Asha'ille",
+    "url": "http://www.arthaey.com/conlang/ashaille/",
+    "author": "Arthaey Angosii",
+    "date": "2010-01-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qat",
+    "long": "art-x-attian",
+    "name": "Attian",
+    "url": "http://linguifex.com/wiki/Attian",
+    "author": "Waahlis",
+    "date": "2013-05-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qau",
+    "long": "art-x-alurhsa",
+    "name": "Alurhsa",
+    "url": "http://alurhsa.org",
+    "author": "Tony Harris",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qav",
+    "long": "art-x-valian",
+    "name": "Valian",
+    "url": "http://linguifex.com/wiki/Valian",
+    "author": "Billy J.B.",
+    "date": "2013-08-30"
+  },
+  {
+    "source": "CLCR",
+    "short": "qaw",
+    "long": "art-x-anglicia",
+    "name": "Anglicia",
+    "url": "http://anglicialingua.wordpress.com",
+    "author": "Austraz Schweizer",
+    "date": "2025-04-02"
+  },
+  {
+    "source": "CLCR",
+    "short": "qax",
+    "long": "art-x-xazik",
+    "name": "Xažik",
+    "url": "http://linguifex.com/wiki/Xa%C5%BEik",
+    "author": "B. Gian James",
+    "date": "2013-10-27"
+  },
+  {
+    "source": "CLCR",
+    "short": "qay",
+    "long": "art-x-ayeri",
+    "name": "Ayeri",
+    "url": "http://benung.nfshost.com/",
+    "author": "Carsten Becker",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qaz",
+    "long": "art-x-adunaic",
+    "name": "Adûnaic",
+    "url": "http://en.wikipedia.org/wiki/Ad%C3%BBnaic",
+    "author": "J.R.R. Tolkien",
+    "date": "2015-05-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qba",
+    "long": "art-x-abcl",
+    "name": "AyBayConLang (ABCL)",
+    "url": "https://aydinbaykara.com/",
+    "author": "Aydin Baykara",
+    "date": "2024-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbb",
+    "long": "art-x-babm",
+    "name": "Babm",
+    "url": "https://en.wikipedia.org/wiki/Babm",
+    "author": "Rikichi (Fuishiki) Okamoto",
+    "date": "2016-01-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbc",
+    "long": "art-x-belter",
+    "name": "Belter Creole",
+    "url": "https://en.wikipedia.org/wiki/Belter_Creole",
+    "author": "Nick Farmer",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbd",
+    "long": "art-x-brooding",
+    "name": "Brooding",
+    "url": "https://linguifex.com/wiki/Brooding",
+    "author": "BenJamin P. Johnson, Veronica Hamilton, Ryan D. Long",
+    "date": "2018-10-26"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbe",
+    "long": "art-x-bearland",
+    "name": "Bearlandic",
+    "url": "http://linguifex.com/wiki/Bearlandic",
+    "author": "Dē Graut Bʉr",
+    "date": "2014-11-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbl",
+    "long": "art-x-baladiri",
+    "name": "Bäladiri",
+    "url": "https://kts.miraheze.org/wiki/B%C3%A4ladiri",
+    "author": "Johannes Drucker",
+    "date": "2018-02-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbm",
+    "long": "art-x-bahasa",
+    "name": "Bahasa Makronezhjë",
+    "url": "https://conworkshop.info/view_language.php?l=BMK",
+    "author": "Aziz Bastosun",
+    "date": "2018-01-27"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbn",
+    "long": "art-x-transban",
+    "name": "Transbanian",
+    "url": "https://transbanian.org",
+    "author": "The Transbanian Organisation",
+    "date": "2025-07-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbo",
+    "long": "art-x-bolak",
+    "name": "Bolak",
+    "url": "http://en.wikipedia.org/wiki/Bolak_language",
+    "author": "Léon Bollack",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbs",
+    "long": "art-x-black",
+    "name": "Black Speech",
+    "url": "https://folk.uib.no/hnohf/o2.htm",
+    "author": "J.R.R. Tolkien",
+    "date": "2018-11-04"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbu",
+    "long": "art-x-budinos",
+    "name": "Budinos",
+    "url": "https://en.wikipedia.org/wiki/Budinos",
+    "author": "Yuri Perevoshchikov, et al.",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qbx",
+    "long": "art-x-basalo",
+    "name": "Basalo",
+    "url": "https://www.basalo.org",
+    "author": "Susie McPeak (amal susi)",
+    "date": "2026-06-26"
+  },
+  {
+    "source": "CLCR",
+    "short": "qca",
+    "long": "art-x-cannic",
+    "name": "Cannic",
+    "url": "http://www.azukania.luporz.com",
+    "author": "Nikhil Sinha",
+    "date": "2012-12-07"
+  },
+  {
+    "source": "CLCR",
+    "short": "qce",
+    "long": "art-x-celinese",
+    "name": "Celinese",
+    "url": "http://celinese.weebly.com/",
+    "author": "A. Ayres",
+    "date": "2013-11-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcg",
+    "long": "art-x-caccigga",
+    "name": "Caccigga",
+    "url": "http://caccigga.webege.com/Conlangs.html",
+    "author": "Sam Stutter",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qch",
+    "long": "art-x-skyland",
+    "name": "Skylandic",
+    "url": "https://linguifex.com/wiki/Skylandic",
+    "author": "Kazu Inoue",
+    "date": "2026-07-09"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcj",
+    "long": "art-x-carrajin",
+    "name": "Carrajina",
+    "url": "http://carrajina.conlang.org/",
+    "author": "Adam Walker",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qck",
+    "long": "art-x-cumbraek",
+    "name": "Cumbraek",
+    "url": "http://www.cumbraek.co.uk/learn.html",
+    "author": "Neil Whalley",
+    "date": "2015-01-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qco",
+    "long": "art-x-aeranir",
+    "name": "Coeñar Aerānir",
+    "url": "https://linguifex.com/wiki/Aeranir",
+    "author": "Gaffney Flancer",
+    "date": "2019-10-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcq",
+    "long": "art-x-ceqli",
+    "name": "Tceqli",
+    "url": "http://ceqli.pbworks.com/w/page/5455970/FrontPage",
+    "author": "Rex F. May",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcr",
+    "long": "art-x-caryas",
+    "name": "Caryas",
+    "url": "http://linguifex.com/wiki/Caryas",
+    "author": "Billy J.B.",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcs",
+    "long": "art-x-commsspr",
+    "name": "Communicationssprache",
+    "url": "https://en.wikipedia.org/wiki/Communicationssprache",
+    "author": "Joseph Schipfer",
+    "date": "2018-03-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcx",
+    "long": "art-x-common",
+    "name": "Common (na Xafen)",
+    "url": "https://webconlang.infiniterecursion.ca/language/common/",
+    "author": "Stephen DeGrace",
+    "date": "2020-02-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qcy",
+    "long": "art-x-cylenian",
+    "name": "Ðeprot Kyleðr Nenanðir",
+    "url": "http://cyll.uk/dheprot-kyledhr-nenandhir.pdf",
+    "author": "Dengs Krysei",
+    "date": "2014-11-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qda",
+    "long": "art-x-damin",
+    "name": "Damin",
+    "url": "http://en.wikipedia.org/wiki/Damin",
+    "author": "the Lardil tribe",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qde",
+    "long": "art-x-delniit",
+    "name": "Delniit",
+    "url": "http://delniit.x10host.com",
+    "author": "Zarainia Frost",
+    "date": "2018-09-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdh",
+    "long": "art-x-dhannua",
+    "name": "Dhannuá",
+    "url": "http://linguifex.com/wiki/Dhannuá",
+    "author": "Billy J.B.",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdi",
+    "long": "art-x-dnii",
+    "name": "D'ni",
+    "url": "http://dni.wikia.com/wiki/D%27ni_Wiki",
+    "author": "Richard Watson",
+    "date": "2015-03-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdj",
+    "long": "art-x-duojjin",
+    "name": "Duojjin",
+    "url": "http://duojjin.blog.com/",
+    "author": "Clayton-Dean Lafontaine",
+    "date": "2014-11-07"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdl",
+    "long": "art-x-delang",
+    "name": "Delang",
+    "url": "http://delang.conlang.org/",
+    "author": "Koppa Dasao",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdm",
+    "long": "art-x-damiyaa",
+    "name": "Damiyaa",
+    "url": "https://docs.google.com/document/d/1zqflYQyZrwnQURi9J5SfhJ2RrC5mGO0jJvTCwVvspCc/edit?usp=sharing",
+    "author": "Aslan Richard",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdn",
+    "long": "art-x-deini",
+    "name": "Deini",
+    "url": "http://conlang.dana.nutter.net/index.php/Deini",
+    "author": "Dana Nutter",
+    "date": "2010-01-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdo",
+    "long": "art-x-dothraki",
+    "name": "Dothraki",
+    "url": "http://www.dothraki.org/",
+    "author": "David J. Peterson",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdr",
+    "long": "art-x-dritok",
+    "name": "Dritok",
+    "url": "http://library.conlang.org/Drytok_TLoK1.pdf",
+    "author": "Donald Boozer",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdt",
+    "long": "art-x-danteria",
+    "name": "Danterian",
+    "url": "https://linguifex.com/wiki/Dãterške_language",
+    "author": "Elliott Wheeler",
+    "date": "2018-12-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdw",
+    "long": "art-x-weltdeut",
+    "name": "Weltdeutsch",
+    "url": "https://en.wikipedia.org/wiki/Weltdeutsch",
+    "author": "Wilhelm Ostwald",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdy",
+    "long": "art-x-wenedyk",
+    "name": "Wenedyk",
+    "url": "http://en.wikipedia.org/wiki/Wenedyk",
+    "author": "Jan van Steenbergen",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qdz",
+    "long": "art-x-damishen",
+    "name": "Damishen",
+    "url": "http://conworkshop.info/view_language.php?l=DMZ",
+    "author": "Axel Krustofski",
+    "date": "2016-07-28"
+  },
+  {
+    "source": "CLCR",
+    "short": "qea",
+    "long": "art-x-take",
+    "name": "Το Ἄνευ Κλίσι Ἑλληνική",
+    "url": "http://www.carolandray.plus.com/TAKE/index.html",
+    "author": "Ray Brown",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qec",
+    "long": "art-x-enchanta",
+    "name": "Enchanta",
+    "url": "https://en.wikipedia.org/wiki/Enchanta",
+    "author": "Suzette Doctolero",
+    "date": "2017-01-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qed",
+    "long": "art-x-edun",
+    "name": "Edun",
+    "url": "https://youtu.be/y9K1gegu-vg",
+    "author": "Biblaridion",
+    "date": "2021-06-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qef",
+    "long": "art-x-efatese",
+    "name": "Efatese",
+    "url": "https://en.wikipedia.org/wiki/Efatese_language",
+    "author": "Daniel MacDonald",
+    "date": "2022-06-04"
+  },
+  {
+    "source": "CLCR",
+    "short": "qeh",
+    "long": "art-x-elasian",
+    "name": "Élászyato meret",
+    "url": "http://linguifex.com/wiki/Elasian",
+    "author": "Billy J.B.",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qek",
+    "long": "art-x-eskayan",
+    "name": "Eskayan",
+    "url": "http://en.wikipedia.org/wiki/Eskayan_language",
+    "author": "Pinay",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qel",
+    "long": "art-x-euroleng",
+    "name": "Eurolengo",
+    "url": "https://en.wikipedia.org/wiki/Eurolengo",
+    "author": "Leslie Jones",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qem",
+    "long": "art-x-epoarc",
+    "name": "Arcaicam Esperantom",
+    "url": "https://en.wikipedia.org/wiki/Arcaicam_Esperantom",
+    "author": "Manuel Halvelik",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qen",
+    "long": "art-x-enochian",
+    "name": "Enochian",
+    "url": "http://en.wikipedia.org/wiki/Enochian",
+    "author": "John Dee & Edward Kelley",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qer",
+    "long": "art-x-eporef",
+    "name": "Reformed Esperanto",
+    "url": "https://en.wikipedia.org/wiki/Reformed_Esperanto",
+    "author": "L.L. Zamenhof",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qet",
+    "long": "art-x-epotwo",
+    "name": "Esperanto II",
+    "url": "https://en.wikipedia.org/wiki/Esperanto_II",
+    "author": "René de Saussure",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qeu",
+    "long": "art-x-europant",
+    "name": "Europanto",
+    "url": "https://en.wikipedia.org/wiki/Europanto",
+    "author": "Diego Marani",
+    "date": "2018-03-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qev",
+    "long": "art-x-edievian",
+    "name": "Edievian",
+    "url": "http://conworkshop.info/view_language.php?l=EDV",
+    "author": "Brandon Cubelo",
+    "date": "2015-03-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfe",
+    "long": "art-x-feorran",
+    "name": "Feorran",
+    "url": "http://www.lingweenie.net/feorran/feorran.html",
+    "author": "Brad Coon",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfh",
+    "long": "art-x-fith",
+    "name": "Fith",
+    "url": "https://www.frathwiki.com/Fith",
+    "author": "Jeffrey Henning",
+    "date": "2019-12-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfi",
+    "long": "art-x-finian",
+    "name": "Finian",
+    "url": "http://linguifex.com/wiki/Finian",
+    "author": "Billy J.B.",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfk",
+    "long": "art-x-folkspra",
+    "name": "Folksprak",
+    "url": "http://folksprak.org/",
+    "author": "the Folkspraak community",
+    "date": "2016-01-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfl",
+    "long": "art-x-faulian",
+    "name": "Faulian",
+    "url": "http://unae.wikia.com/wiki/Faulian_language",
+    "author": "Thomas R.C. de Roo",
+    "date": "2014-11-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfn",
+    "long": "art-x-fenghir",
+    "name": "Fén Ghír",
+    "url": "http://linguifex.com/wiki/Fén_Ghír",
+    "author": "Tadhg N. Sráide",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfo",
+    "long": "art-x-formosan",
+    "name": "Formosan",
+    "url": "https://en.wikipedia.org/wiki/George_Psalmanazar",
+    "author": "George Psalmanazar",
+    "date": "2017-01-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfr",
+    "long": "art-x-florenze",
+    "name": "Florenze",
+    "url": "http://conworkshop.info/view_language.php?l=FLZ",
+    "author": "Andrew Pereira Justiniano",
+    "date": "2016-10-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfs",
+    "long": "art-x-frithey",
+    "name": "Friðejaskir / Frithey",
+    "url": "http://conworkshop.info/view_language.php?l=FSK",
+    "author": "Jökull",
+    "date": "2015-03-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfy",
+    "long": "art-x-feayran",
+    "name": "Feayran",
+    "url": "http://feayran.webs.com/",
+    "author": "David Edwards",
+    "date": "2011-09-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qfz",
+    "long": "art-x-fazul",
+    "name": "Fazul",
+    "url": "http://conworkshop.info/view_language.php?l=FZL",
+    "author": "Ava Kendall",
+    "date": "2017-01-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgb",
+    "long": "art-x-globasa",
+    "name": "Globasa",
+    "url": "https://www.globasa.net/",
+    "author": "Hector Ortega",
+    "date": "2024-10-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgd",
+    "long": "art-x-godelic",
+    "name": "Godelician",
+    "url": "http://linguifex.com/wiki/Godelician",
+    "author": "Frederic Bayer",
+    "date": "2015-02-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgi",
+    "long": "art-x-uzili",
+    "name": "Uzili",
+    "url": "https://conworkshop.com/view_language.php?l=UZX",
+    "author": "A. Grogan",
+    "date": "2019-03-19"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgl",
+    "long": "art-x-glosa",
+    "name": "Glosa",
+    "url": "http://en.wikipedia.org/wiki/Glosa",
+    "author": "Ron Clark & Wendy Ashby",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgm",
+    "long": "art-x-gomain",
+    "name": "Gomain",
+    "url": "http://www.aanhrush.com/gomain/index.htm",
+    "author": "Zachary Hart",
+    "date": "2015-01-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgr",
+    "long": "art-x-gripping",
+    "name": "Gripping Language",
+    "url": "http://000024.org/conlang/gripping.html",
+    "author": "Alex Fink & Sai",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgs",
+    "long": "art-x-guosa",
+    "name": "Guosa",
+    "url": "https://en.wikipedia.org/wiki/Guosa",
+    "author": "Alex Igbineweka",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgt",
+    "long": "art-x-valthung",
+    "name": "Valthungian",
+    "url": "https://linguifex.com/wiki/Valthungian",
+    "author": "BenJamin P. Johnson",
+    "date": "2019-02-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgu",
+    "long": "art-x-univglot",
+    "name": "Universalglot",
+    "url": "https://en.wikipedia.org/wiki/Universalglot",
+    "author": "Jean Pirro",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgv",
+    "long": "art-x-gravgaln",
+    "name": "Graavgaaln",
+    "url": "http://www.reocities.com/Athens/4745/graav.html",
+    "author": "Adam Walker",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qgz",
+    "long": "art-x-gzbb",
+    "name": "Gjâ-Zym-Byn",
+    "url": "http://jimhenry.conlang.org/gzb/gzb.htm",
+    "author": "Jim Henry",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qha",
+    "long": "art-x-halacae",
+    "name": "Halacae",
+    "url": "https://docs.google.com/document/d/1mZ2IGrIbfYlUwfuZ53_S0n5O2ne9JUKV0yinIyNwLFU/edit?usp=sharing",
+    "author": "R74n",
+    "date": "2023-08-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhd",
+    "long": "art-x-newdutch",
+    "name": "The New Dutch",
+    "url": "https://conworkshop.com/view_language.php?l=HID",
+    "author": "Kasidit Srichompoo",
+    "date": "2018-10-02"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhe",
+    "long": "art-x-shpre",
+    "name": "Shpre",
+    "url": "https://www.laghariportals.com/hekenic",
+    "author": "ZeWei",
+    "date": "2026-03-01"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhi",
+    "long": "art-x-shivaisi",
+    "name": "Shiväisith",
+    "url": "https://marvelcinematicuniverse.fandom.com/wiki/Shiv%C3%A4isith",
+    "author": "David J. Peterson",
+    "date": "2020-06-11"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhk",
+    "long": "art-x-harakti",
+    "name": "Harākti",
+    "url": "http://linguifex.com/wiki/Har%C4%81kti",
+    "author": "Andrej Schütz",
+    "date": "2013-09-12"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhl",
+    "long": "art-x-helsen",
+    "name": "Helsen",
+    "url": "http://conworkshop.info/view_language.php?l=SHL",
+    "author": "Harry Hult",
+    "date": "2015-05-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhn",
+    "long": "art-x-hani",
+    "name": "Hani",
+    "url": "http://strengthofthehills.tripod.com/hanilanguageandculturepage/",
+    "author": "Spence Hill",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhp",
+    "long": "art-x-hkzepefh",
+    "name": "Hkžepefhsž",
+    "url": "https://github.com/Krysiuuuuu/New-conlang/blob/main/README.md",
+    "author": "Krystian Aniśko",
+    "date": "2026-01-27"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhr",
+    "long": "art-x-hrasic",
+    "name": "Hrasic",
+    "url": "http://linguifex.com/wiki/Hrasic",
+    "author": "Waahlis",
+    "date": "2013-05-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhs",
+    "long": "art-x-horozhi",
+    "name": "Horozhi Seleshia",
+    "url": "https://leswaggoner.com/horozhi-seleshia/",
+    "author": "Leslie R. Waggoner III",
+    "date": "2025-06-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qht",
+    "long": "art-x-hadokai",
+    "name": "Hadokai Tubatonona",
+    "url": "https://leswaggoner.com/hadokai-tubatonona/",
+    "author": "Leslie R. Waggoner III",
+    "date": "2025-04-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhu",
+    "long": "art-x-hoatak",
+    "name": "Hoatak Urtakan",
+    "url": "https://leswaggoner.com/hoatak-urtakan/",
+    "author": "Leslie R. Waggoner III",
+    "date": "2025-06-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qhv",
+    "long": "art-x-valyrian",
+    "name": "High Valyrian",
+    "url": "http://en.wikipedia.org/wiki/Valyrian_languages",
+    "author": "David J. Peterson",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qia",
+    "long": "art-x-iazychie",
+    "name": "Iazychie",
+    "url": "https://en.wikipedia.org/wiki/Iazychie",
+    "author": "Ukrainian Russophiles",
+    "date": "2017-01-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qid",
+    "long": "art-x-idrani",
+    "name": "Idrani",
+    "url": "http://idrani.perastar.com/",
+    "author": "Trent Pehrson",
+    "date": "2017-12-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qie",
+    "long": "art-x-savie",
+    "name": "Standard Average Indo-European (SAvIE)",
+    "url": "https://cals.info/language/standard-average-indo-european/",
+    "author": "Jasmine Andrever-Wright",
+    "date": "2024-08-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qii",
+    "long": "art-x-arini",
+    "name": "Arini",
+    "url": "https://conlang.fandom.com/wiki/Arini",
+    "author": "Adonái Castro",
+    "date": "2025-08-01"
+  },
+  {
+    "source": "CLCR",
+    "short": "qik",
+    "long": "art-x-iaskyon",
+    "name": "Iaskyon",
+    "url": "http://linguifex.com/wiki/Iaskyon",
+    "author": "Kenneth Ngan",
+    "date": "2014-03-02"
+  },
+  {
+    "source": "CLCR",
+    "short": "qil",
+    "long": "art-x-ilaini",
+    "name": "Ilaini",
+    "url": "http://www.valdyas.org/irina/valdyas/ilaini/",
+    "author": "Irina Rempt",
+    "date": "2017-01-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qin",
+    "long": "art-x-idiomneu",
+    "name": "Idiom Neutral",
+    "url": "http://en.wikipedia.org/wiki/Idiom_Neutral",
+    "author": "Waldemar Rosenberger",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qio",
+    "long": "art-x-ioveb",
+    "name": "IoVeb",
+    "url": "https://groups.google.com/forum/#!searchin/alt.language.artificial/IoVeb%7Csort:relevance",
+    "author": "Cassondra Foesch",
+    "date": "2016-06-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qiq",
+    "long": "art-x-iqglic",
+    "name": "Iqglic",
+    "url": "https://www.ostracodfiles.com/iqglic/iqglic.html",
+    "author": "Jack Eisenmann",
+    "date": "2025-07-30"
+  },
+  {
+    "source": "CLCR",
+    "short": "qir",
+    "long": "art-x-vairish",
+    "name": "Vairish",
+    "url": "https://linguifex.com/wiki/Vairish",
+    "author": "Ethan Zajac",
+    "date": "2024-11-19"
+  },
+  {
+    "source": "CLCR",
+    "short": "qis",
+    "long": "art-x-iiooqas",
+    "name": "Iiooqas",
+    "url": "http://iiooqas.net/?lang=en",
+    "author": "Nova Hutfleß",
+    "date": "2025-08-14"
+  },
+  {
+    "source": "CLCR",
+    "short": "qit",
+    "long": "art-x-ithkuil",
+    "name": "Ithkuil",
+    "url": "http://www.ithkuil.net/",
+    "author": "John Quijada",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qiv",
+    "long": "art-x-isaddu",
+    "name": "Vrkhazhian",
+    "url": "https://www.frathwiki.com/Vrkhazhian",
+    "author": "Malcolm Holborne",
+    "date": "2014-12-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qiw",
+    "long": "art-x-intal",
+    "name": "Intal",
+    "url": "https://en.wikipedia.org/wiki/Intal_language",
+    "author": "Erich Weferling",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qje",
+    "long": "art-x-jeiios",
+    "name": "Jeïos",
+    "url": "http://jeiios.de",
+    "author": "Marvin Johanning",
+    "date": "2015-06-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qjg",
+    "long": "art-x-jolgoleg",
+    "name": "Jølgoleg",
+    "url": "http://conworkshop.info/view_language.php?l=JGG",
+    "author": "Oliver Williams",
+    "date": "2015-08-12"
+  },
+  {
+    "source": "CLCR",
+    "short": "qjk",
+    "long": "art-x-jahkarra",
+    "name": "Jáhkarrá",
+    "url": "https://conworkshop.com/view_language.php?l=jhk",
+    "author": "David Müller",
+    "date": "2019-07-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qjr",
+    "long": "art-x-jarda",
+    "name": "Jarda",
+    "url": "https://www.prismnet.com/~hmiller/lang/Jarda/index.html",
+    "author": "Herman Miller",
+    "date": "2015-12-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qjt",
+    "long": "art-x-jutean",
+    "name": "Jutean",
+    "url": "http://conworkshop.info/view_language.php?l=JUT",
+    "author": "Juhan Telschow",
+    "date": "2017-09-12"
+  },
+  {
+    "source": "CLCR",
+    "short": "qju",
+    "long": "art-x-juhash",
+    "name": "Juhash",
+    "url": "http://conworkshop.info/view_language.php?l=JUH",
+    "author": "Evan May",
+    "date": "2017-01-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qka",
+    "long": "art-x-kalusa",
+    "name": "Kalusa",
+    "url": "http://web.archive.org/web/20060714235222/http://kalusa.fiziwig.com/",
+    "author": "Gary Shannon",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkb",
+    "long": "art-x-kobaian",
+    "name": "Kobaïan",
+    "url": "https://en.wikipedia.org/wiki/Koba%C3%AFan",
+    "author": "Christian Vander",
+    "date": "2015-10-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkd",
+    "long": "art-x-kardak",
+    "name": "Kardak",
+    "url": "https://www.facebook.com/groups/KardakSetheerien/",
+    "author": "Mike Bacon",
+    "date": "2013-11-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qke",
+    "long": "art-x-kelen",
+    "name": "Kēlen",
+    "url": "http://www.terjemar.net/",
+    "author": "Sylvia Sotomayor",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkh",
+    "long": "art-x-khisadam",
+    "name": "Khīsadamiurī",
+    "url": "http://khisadamiuri.tumblr.com",
+    "author": "Cedric J.N. Ludlow",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qki",
+    "long": "art-x-kiwi",
+    "name": "Kiwi",
+    "url": "http://linguifex.com/wiki/Kiwi",
+    "author": "Waahlis",
+    "date": "2013-09-04"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkj",
+    "long": "art-x-kaklian",
+    "name": "Kaklian",
+    "url": "https://conworkshop.com/view_language.php?l=KAKLI",
+    "author": "Veofree Johnson",
+    "date": "2026-04-24"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkk",
+    "long": "art-x-kiliki",
+    "name": "Kiliki",
+    "url": "https://en.wikipedia.org/wiki/Kiliki_language",
+    "author": "Madhan Karky",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkl",
+    "long": "art-x-kiel",
+    "name": "Kiel",
+    "url": "http://conworkshop.info/view_language.php?l=DMA",
+    "author": "Daniel Adler",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkm",
+    "long": "art-x-kronurum",
+    "name": "I Kronurum",
+    "url": "http://linguifex.com/wiki/I_Kronurum",
+    "author": "Nicolas Straccia",
+    "date": "2015-12-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkn",
+    "long": "art-x-katsuvia",
+    "name": "Katsuvian",
+    "url": "https://conworkshop.com/view_language.php?l=AUV",
+    "author": "Kärvjal Tämöö",
+    "date": "2019-06-20"
+  },
+  {
+    "source": "CLCR",
+    "short": "qko",
+    "long": "art-x-koraakii",
+    "name": "Kõraakii",
+    "url": "http://koeraakii.tk",
+    "author": "Marvin Johanning",
+    "date": "2015-06-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkr",
+    "long": "art-x-krig",
+    "name": "Krig",
+    "url": "http://krig-conlang.blogspot.com/",
+    "author": "Jeff Sheets",
+    "date": "2010-01-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qks",
+    "long": "art-x-kash",
+    "name": "Kash",
+    "url": "http://cinduworld.tripod.com/contents.htm",
+    "author": "Roger Mills",
+    "date": "2015-12-31"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkt",
+    "long": "art-x-ktii",
+    "name": "Kti",
+    "url": "http://conlang.wikia.com/wiki/Kti",
+    "author": "J. Drucker",
+    "date": "2014-07-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qku",
+    "long": "art-x-khuzdul",
+    "name": "Khuzdul",
+    "url": "https://en.wikipedia.org/wiki/Khuzdul",
+    "author": "J.R.R. Tolkien",
+    "date": "2018-03-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkw",
+    "long": "art-x-kamakawi",
+    "name": "Kamakawi",
+    "url": "http://dedalvs.com/kamakawi/main.html",
+    "author": "David J. Peterson",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkx",
+    "long": "art-x-kalabax",
+    "name": "Kalaba-X",
+    "url": "http://en.wikipedia.org/wiki/Kalaba-X",
+    "author": "Kenneth L. Pike",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qky",
+    "long": "art-x-anyu",
+    "name": "Kolyma Ainu",
+    "url": "https://conworkshop.com/view_language.php?l=AIX",
+    "author": "Rowan Jacobs",
+    "date": "2018-08-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qkz",
+    "long": "art-x-kauzasia",
+    "name": "Kauzasian",
+    "url": "http://conworkshop.info/view_language.php?l=KZP",
+    "author": "D. Alfaro",
+    "date": "2015-05-27"
+  },
+  {
+    "source": "CLCR",
+    "short": "qla",
+    "long": "art-x-linepari",
+    "name": "Lineparine",
+    "url": "https://sites.google.com/site/3tvalineparine/home",
+    "author": "Fafs Falira Sashimi",
+    "date": "2017-09-02"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlb",
+    "long": "art-x-lukapona",
+    "name": "Luka Pona",
+    "url": "https://sona.pona.la/wiki/luka_pona",
+    "author": "jan Olipija, et al.",
+    "date": "2025-07-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlc",
+    "long": "art-x-lincos",
+    "name": "Lincos",
+    "url": "https://en.wikipedia.org/wiki/Lincos_(artificial_language)",
+    "author": "Hans Freudenthal",
+    "date": "2017-01-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qld",
+    "long": "art-x-logopand",
+    "name": "Logopandecteision",
+    "url": "https://en.wikipedia.org/wiki/Logopandecteision",
+    "author": "Sir Thomas Urquhart",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qle",
+    "long": "art-x-lefso",
+    "name": "Modernized Lefso",
+    "url": "https://docs.google.com/document/d/13JIoeJSC3_dB3PAiKjcB9pmaQGLnI4UJBP2btnC_fcw/edit?tab=t.0",
+    "author": "Marco Lucas Ventura",
+    "date": "2025-02-07"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlf",
+    "long": "art-x-laefeves",
+    "name": "Laefêvëši",
+    "url": "http://www.frathwiki.com/Laef%C3%AAv%C3%AB%C5%A1i",
+    "author": "Andrej Schütz",
+    "date": "2013-08-24"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlg",
+    "long": "art-x-generali",
+    "name": "Lingua Generalis",
+    "url": "https://en.wikipedia.org/wiki/Lingua_generalis",
+    "author": "Gottfried Leibniz",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlh",
+    "long": "art-x-lhenazi",
+    "name": "Lhenazi",
+    "url": "http://www.arthaey.com/conlang/lhenazi/",
+    "author": "Arthaey Angosii",
+    "date": "2010-01-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qli",
+    "long": "art-x-ignota",
+    "name": "Lingua Ignota",
+    "url": "http://en.wikipedia.org/wiki/Lingua_Ignota",
+    "author": "Hildegard of Bingen",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlj",
+    "long": "art-x-khlijha",
+    "name": "Khlìjha",
+    "url": "http://pueymccleary.deviantart.com/journal/",
+    "author": "James William McCleary",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlk",
+    "long": "art-x-lupikku",
+    "name": "Lupikku",
+    "url": "http://oshojo.xyz/index.php?id=lupikku",
+    "author": "Oshojo",
+    "date": "2017-09-01"
+  },
+  {
+    "source": "CLCR",
+    "short": "qll",
+    "long": "art-x-qualle",
+    "name": "Qualleish",
+    "url": "https://qualleish.org",
+    "author": "Milan Raymakers",
+    "date": "2026-08-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qln",
+    "long": "art-x-nouvelle",
+    "name": "Langue Nouvelle",
+    "url": "http://en.wikipedia.org/wiki/Langue_nouvelle",
+    "author": "Joachim Faiguet de Villeneuve",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlo",
+    "long": "art-x-loglan",
+    "name": "Loglan",
+    "url": "http://en.wikipedia.org/wiki/Loglan",
+    "author": "James Cooke Brown",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlp",
+    "long": "art-x-planeta",
+    "name": "Lingwa de Planeta",
+    "url": "http://en.wikipedia.org/wiki/Lingwa_de_planeta",
+    "author": "Dmitri Ivanov",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlr",
+    "long": "art-x-lrahran",
+    "name": "Lrahran",
+    "url": "http://www.reocities.com/Athens/4745/clouds.html",
+    "author": "Adam Walker",
+    "date": "2011-09-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qls",
+    "long": "art-x-lsff",
+    "name": "Latino sine Flexione",
+    "url": "http://en.wikipedia.org/wiki/Latino_sine_Flexione",
+    "author": "Giuseppe Peano",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlt",
+    "long": "art-x-lortho",
+    "name": "Lortho",
+    "url": "https://lortho.conlang.org/",
+    "author": "Brian B. Bourque",
+    "date": "2018-01-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlu",
+    "long": "art-x-luthic",
+    "name": "Luthic",
+    "url": "https://linguifex.com/wiki/Luthic",
+    "author": "Lúcia Yamane",
+    "date": "2025-01-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlv",
+    "long": "art-x-lonish",
+    "name": "Lonish",
+    "url": "http://conworkshop.info/view_language.php?l=LNS",
+    "author": "Pim Boonen",
+    "date": "2015-10-28"
+  },
+  {
+    "source": "CLCR",
+    "short": "qlx",
+    "long": "art-x-loxian",
+    "name": "Loxian",
+    "url": "https://en.wikipedia.org/wiki/Loxian",
+    "author": "Roma Ryan",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qly",
+    "long": "art-x-lydnevi",
+    "name": "Lydnevi",
+    "url": "https://en.wikipedia.org/wiki/Lydnevi",
+    "author": "Libor Sztemon",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qma",
+    "long": "art-x-mandoa",
+    "name": "Mando'a",
+    "url": "https://starwars.fandom.com/wiki/Mando'a",
+    "author": "Karen Traviss",
+    "date": "2025-11-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmc",
+    "long": "art-x-mablic",
+    "name": "Mablic",
+    "url": "https://conworkshop.com/view_language.php?l=MBI",
+    "author": "L. Genzel",
+    "date": "2019-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmd",
+    "long": "art-x-mondial",
+    "name": "Mondial",
+    "url": "https://en.wikipedia.org/wiki/Mondial_language",
+    "author": "Dr. Helge Heimer",
+    "date": "2017-06-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmg",
+    "long": "art-x-mbamigi",
+    "name": "Mbamigi",
+    "url": "http://conworkshop.info/view_language.php?l=MBA",
+    "author": "Izaak",
+    "date": "2017-07-09"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmi",
+    "long": "art-x-isyan",
+    "name": "Isyan",
+    "url": "http://conworkshop.info/view_language.php?l=MIS",
+    "author": "Jonathan Stockman",
+    "date": "2014-09-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmj",
+    "long": "art-x-maltcegj",
+    "name": "Maltcégj",
+    "url": "https://linguifex.com/wiki/Maltc%C3%A9gj",
+    "author": "BenJamin P. Johnson",
+    "date": "2023-08-24"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmk",
+    "long": "art-x-mikiana",
+    "name": "Mikiana",
+    "url": "http://www.kreativekorp.com/mikiana/",
+    "author": "Rebecca G. Bettencourt",
+    "date": "2010-01-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qml",
+    "long": "art-x-mundolin",
+    "name": "Mundolinco",
+    "url": "http://en.wikipedia.org/wiki/Mundolinco",
+    "author": "J. Braakman",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmn",
+    "long": "art-x-umbrean",
+    "name": "Umbrean",
+    "url": "http://linguifex.com/wiki/Umbrean",
+    "author": "Zelos Malum",
+    "date": "2013-10-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmo",
+    "long": "art-x-moten",
+    "name": "Moten",
+    "url": "http://christophoronomicon.blogspot.com/p/moten-language.html",
+    "author": "Christophe Grandsire-Koevoets",
+    "date": "2015-01-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmt",
+    "long": "art-x-manti",
+    "name": "Mänti",
+    "url": "https://en.wikipedia.org/wiki/M%C3%A4nti",
+    "author": "Daniel Tammet",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmu",
+    "long": "art-x-muna",
+    "name": "Muna",
+    "url": "http://linguifex.com/wiki/Muna",
+    "author": "Miguel Bartelsman",
+    "date": "2015-03-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmv",
+    "long": "art-x-mahavic",
+    "name": "Old Mahavic",
+    "url": "http://conworkshop.info/view_language.php?l=MHV",
+    "author": "Ava Kendall",
+    "date": "2017-01-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qmz",
+    "long": "art-x-zaum",
+    "name": "Zaum",
+    "url": "https://en.wikipedia.org/wiki/Zaum",
+    "author": "Velimir Khlebnikov, et al.",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qna",
+    "long": "art-x-nadsat",
+    "name": "Nadsat",
+    "url": "http://en.wikipedia.org/wiki/Nadsat",
+    "author": "Anthony Burgess",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnb",
+    "long": "art-x-nalbino",
+    "name": "Nal Bino",
+    "url": "http://en.wikipedia.org/wiki/Nal_Bino",
+    "author": "Sébastian Verheggen",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnd",
+    "long": "art-x-xynder",
+    "name": "Xynder",
+    "url": "http://conworkshop.info/view_language.php?l=XYN",
+    "author": "Dean Fernandez",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qne",
+    "long": "art-x-neolatin",
+    "name": "Neolatino Romance",
+    "url": "https://neolatino.eu/",
+    "author": "Jordi Cassany-Bates",
+    "date": "2026-06-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qng",
+    "long": "art-x-cwengar",
+    "name": "Cwengâr",
+    "url": "http://linguifex.com/wiki/Cwengâr",
+    "author": "Tadhg N. Sráide",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnh",
+    "long": "art-x-northead",
+    "name": "Northeadish",
+    "url": "https://linguifex.com/wiki/Northeadish",
+    "author": "BenJamin P. Johnson",
+    "date": "2023-08-24"
+  },
+  {
+    "source": "CLCR",
+    "short": "qni",
+    "long": "art-x-unish",
+    "name": "Unish",
+    "url": "https://en.wikipedia.org/wiki/Unish",
+    "author": "Sejong University, Korea",
+    "date": "2017-06-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnj",
+    "long": "art-x-wenja",
+    "name": "Wenja",
+    "url": "https://en.wikipedia.org/wiki/Wenja_language",
+    "author": "Andrew & Brenna Byrd",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnk",
+    "long": "art-x-nyspeke",
+    "name": "Nỳspèke",
+    "url": "http://caccigga.webege.com/Conlangs.html",
+    "author": "Sam Stutter",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnl",
+    "long": "art-x-novoslov",
+    "name": "Novoslovnica",
+    "url": "http://cals.conlang.org/language/novoslovnica/",
+    "author": "Jegor Karpov",
+    "date": "2015-07-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qno",
+    "long": "art-x-norsian",
+    "name": "Norsian",
+    "url": "http://unae.wikia.com/wiki/Norsian_language",
+    "author": "Thomas R.C. de Roo",
+    "date": "2014-11-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnp",
+    "long": "art-x-nepoki",
+    "name": "Nēpoki",
+    "url": "http://linguifex.com/wiki/N%C4%93poki",
+    "author": "Wilhelm Stetter",
+    "date": "2014-11-07"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnr",
+    "long": "art-x-novegrad",
+    "name": "Novegradian",
+    "url": "http://www.veche.net/novegradian",
+    "author": "Martin Posthumus",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qns",
+    "long": "art-x-neoslav",
+    "name": "Neoslavonic",
+    "url": "http://www.neoslavonic.org/",
+    "author": "Vojtech Merunka",
+    "date": "2011-09-24"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnt",
+    "long": "art-x-netagin",
+    "name": "Netagin",
+    "url": "http://linguifex.com/wiki/Netagin",
+    "author": "Ílchőfti Lēmáthīd",
+    "date": "2014-01-04"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnv",
+    "long": "art-x-navi",
+    "name": "Na'vi",
+    "url": "http://learnnavi.org/",
+    "author": "Paul Frommer",
+    "date": "2013-05-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnw",
+    "long": "art-x-newspeak",
+    "name": "Newspeak",
+    "url": "https://en.wikipedia.org/wiki/Newspeak",
+    "author": "George Orwell",
+    "date": "1984-04-04"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnx",
+    "long": "art-x-nithalos",
+    "name": "Nithalosian",
+    "url": "http://conworkshop.info/view_language.php?l=NXS",
+    "author": "Jayden Carr",
+    "date": "2014-02-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qny",
+    "long": "art-x-nimyad",
+    "name": "Nimyad",
+    "url": "http://nimyad.org/wiki/Main_Page",
+    "author": "Thomas Thurman",
+    "date": "2010-01-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qnz",
+    "long": "art-x-nzaysa",
+    "name": "Buruya Nzaysa",
+    "url": "http://tzirtzi.ipage.com/akana/index.php?title=Buruya_Nzaysa",
+    "author": "Jan Strasser",
+    "date": "2011-09-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qoc",
+    "long": "art-x-ochrien",
+    "name": "Ochrien",
+    "url": "https://www.facebook.com/celinot",
+    "author": "A. Ayres",
+    "date": "2015-01-06"
+  },
+  {
+    "source": "CLCR",
+    "short": "qok",
+    "long": "art-x-okuna",
+    "name": "Okuna",
+    "url": "http://pearson.conlang.org/",
+    "author": "Matt Pearson",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qos",
+    "long": "art-x-qosmiani",
+    "name": "Qôsmianî",
+    "url": "https://eo.wikipedia.org/wiki/Kosmiano",
+    "author": "Wilburg Massat Law Beatty",
+    "date": "2018-03-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qot",
+    "long": "art-x-ortaturk",
+    "name": "Ortatürk",
+    "url": "https://en.wikipedia.org/wiki/Ortat%C3%BCrk",
+    "author": "Baxtiyar Kärimov, Shoahmad Mutalov",
+    "date": "2026-04-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qov",
+    "long": "art-x-votgil",
+    "name": "Vötgil",
+    "url": "https://ostracodfiles.com/votgil/main.html",
+    "author": "Jack Eisenmann",
+    "date": "2025-07-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpa",
+    "long": "art-x-palawa",
+    "name": "Palawa Kani",
+    "url": "https://en.wikipedia.org/wiki/Palawa_kani",
+    "author": "Tasmanian Aboriginal Centre",
+    "date": "2022-06-04"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpc",
+    "long": "art-x-poczonka",
+    "name": "Poczonkaxles",
+    "url": "https://pcznk.thecoolcats.xyz/wiki/index.php/Viki_Poczonkaxles:What_is_Poczonkaxles%3F",
+    "author": "jan Pisowe (Vintefejlin), jan juna Kulusepelipowi (Potšonkanolme), et al.",
+    "date": "2025-08-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qph",
+    "long": "art-x-phun",
+    "name": "Phun",
+    "url": "https://kaeru2193.net/phunlang/",
+    "author": "kaeru2193",
+    "date": "2026-03-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpk",
+    "long": "art-x-pakuni",
+    "name": "Pakuni",
+    "url": "http://www.frathwiki.com/Pakuni",
+    "author": "Victoria Fromkin",
+    "date": "2015-10-28"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpl",
+    "long": "art-x-pasiling",
+    "name": "Pasilingua",
+    "url": "https://en.wikipedia.org/wiki/Pasilingua",
+    "author": "Paul Steiner",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpn",
+    "long": "art-x-pandunia",
+    "name": "Pandunia",
+    "url": "http://pandunia.info/",
+    "author": "Risto Kupsala",
+    "date": "2018-01-30"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpv",
+    "long": "art-x-viossa",
+    "name": "Viossa",
+    "url": "https://en.wikipedia.org/wiki/Viossa",
+    "author": "r/conlangs",
+    "date": "2022-12-28"
+  },
+  {
+    "source": "CLCR",
+    "short": "qpy",
+    "long": "art-x-pyash",
+    "name": "Ksom Pyash",
+    "url": "http://pyac.ca",
+    "author": "Andrii Logan Zvorygin",
+    "date": "2022-03-12"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrc",
+    "long": "art-x-realchar",
+    "name": "Real Character",
+    "url": "https://en.wikipedia.org/wiki/An_Essay_Towards_a_Real_Character,_and_a_Philosophical_Language",
+    "author": "John Wilkins",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrd",
+    "long": "art-x-romanid",
+    "name": "Romanid",
+    "url": "https://en.wikipedia.org/wiki/Romanid",
+    "author": "Zoltán Magyar",
+    "date": "2018-03-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qre",
+    "long": "art-x-ured",
+    "name": "uREd",
+    "url": "http://linguifex.com/wiki/UREd",
+    "author": "Serena Innocenti",
+    "date": "2014-05-11"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrg",
+    "long": "art-x-ragi",
+    "name": "Ragi",
+    "url": "http://strengthofthehills.tripod.com/hanilanguageandculturepage/id12.html",
+    "author": "Spence Hill",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrh",
+    "long": "art-x-romulan",
+    "name": "Romulan",
+    "url": "http://www.rihannsu.org/arch/www.rihan.org/drupal.html",
+    "author": "Diane Duane",
+    "date": "2021-06-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qri",
+    "long": "art-x-riss",
+    "name": "Ris",
+    "url": "http://linguifex.com/wiki/Ris",
+    "author": "Waahlis",
+    "date": "2013-06-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrj",
+    "long": "art-x-rejistan",
+    "name": "Rejistanian",
+    "url": "https://gist.github.com/101728",
+    "author": "Mechthild Czapp",
+    "date": "2011-09-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrk",
+    "long": "art-x-rikchik",
+    "name": "Rikchik",
+    "url": "http://suberic.net/~dmm/rikchik/language/language.html",
+    "author": "Denis Moskowitz",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrm",
+    "long": "art-x-romanico",
+    "name": "Romániço",
+    "url": "https://en.wikipedia.org/wiki/Rom%C3%A1ni%C3%A7o",
+    "author": "Οὖτις",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrn",
+    "long": "art-x-karnisna",
+    "name": "Karnišna",
+    "url": "http://linguifex.com/wiki/Karni%C5%A1na",
+    "author": "Andrej Schütz",
+    "date": "2014-02-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qro",
+    "long": "art-x-rooo",
+    "name": "Ro",
+    "url": "http://en.wikipedia.org/wiki/Ro_(artificial_language)",
+    "author": "Rev. Edward Powell Foster",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrp",
+    "long": "art-x-uropi",
+    "name": "Uropi",
+    "url": "http://en.wikipedia.org/wiki/Uropi",
+    "author": "Joël Landais",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrr",
+    "long": "art-x-rjargi",
+    "name": "Rjargi",
+    "url": "http://linguifex.com/wiki/Rjargi",
+    "author": "Miguel Bartelsman",
+    "date": "2014-05-01"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrs",
+    "long": "art-x-resos",
+    "name": "Resos Sus-Sana",
+    "url": "http://conworkshop.info/view_language.php?l=RAS",
+    "author": "David Malmström",
+    "date": "2015-10-13"
+  },
+  {
+    "source": "CLCR",
+    "short": "qru",
+    "long": "art-x-runyakit",
+    "name": "Runyakitara",
+    "url": "https://en.wikipedia.org/wiki/Runyakitara_language",
+    "author": "Ugandan Universities",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qry",
+    "long": "art-x-yerkish",
+    "name": "Yerkish",
+    "url": "https://en.wikipedia.org/wiki/Yerkish",
+    "author": "Ernst von Glasersfeld",
+    "date": "2017-01-05"
+  },
+  {
+    "source": "CLCR",
+    "short": "qrz",
+    "long": "art-x-anrish",
+    "name": "Anrish",
+    "url": "https://linguifex.com/wiki/Anrish",
+    "author": "Aedemn Egnras",
+    "date": "2019-02-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsa",
+    "long": "art-x-salhari",
+    "name": "Salhari",
+    "url": "http://cals.conlang.org/language/salhari/",
+    "author": "Alex Sands",
+    "date": "2013-12-11"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsb",
+    "long": "art-x-sambahsa",
+    "name": "Sambahsa",
+    "url": "http://en.wikipedia.org/wiki/Sambahsa",
+    "author": "Olivier Simon",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsc",
+    "long": "art-x-socul",
+    "name": "Soc'ul'",
+    "url": "https://linguifex.com/wiki/Category:Soc%27ul%27_language",
+    "author": "Dillon Hartwig",
+    "date": "2024-01-14"
+  },
+  {
+    "source": "CLCR",
+    "short": "qse",
+    "long": "art-x-skerre",
+    "name": "Skerre",
+    "url": "http://tsketar.conlang.org/conlangs/skerre/skerremain.html",
+    "author": "Doug Ball",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsf",
+    "long": "art-x-verduria",
+    "name": "Verdurian",
+    "url": "http://www.zompist.com/verdurian.htm",
+    "author": "Mark Rosenfelder",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsg",
+    "long": "art-x-sagavi",
+    "name": "Sagavi",
+    "url": "https://sites.google.com/site/sagavisk/",
+    "author": "Paul Jones",
+    "date": "2013-12-07"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsh",
+    "long": "art-x-shikathi",
+    "name": "Shikathi",
+    "url": "http://conworkshop.info/view_language.php?l=SHK",
+    "author": "James Allen",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsi",
+    "long": "art-x-silos",
+    "name": "Silōs",
+    "url": "http://linguifex.com/wiki/Silōs_language",
+    "author": "Clayton Williams & Andrew John Bevolo IV",
+    "date": "2015-01-10"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsj",
+    "long": "art-x-shaj",
+    "name": "Shaj",
+    "url": "http://conlang.wikia.com/wiki/Shaj",
+    "author": "Joshua Levin",
+    "date": "2016-01-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsk",
+    "long": "art-x-sakasul",
+    "name": "Sakasul",
+    "url": "https://github.com/quantum1423/sakasul",
+    "author": "Kenji Sawatari",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsl",
+    "long": "art-x-silindio",
+    "name": "Silindion",
+    "url": "http://erelion.free.fr/",
+    "author": "Elliott Lash",
+    "date": "2015-03-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsn",
+    "long": "art-x-sandic",
+    "name": "Sandic",
+    "url": "http://wytn-awake.blogspot.com/",
+    "author": "A.C. Simon",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qso",
+    "long": "art-x-solresol",
+    "name": "Solresol",
+    "url": "http://en.wikipedia.org/wiki/Solresol",
+    "author": "François Sudre",
+    "date": "2015-01-08"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsp",
+    "long": "art-x-spokil",
+    "name": "Spokil",
+    "url": "http://en.wikipedia.org/wiki/Spokil",
+    "author": "Adolphe Nicolas",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsq",
+    "long": "art-x-siberian",
+    "name": "Siberian",
+    "url": "http://volgota.com/",
+    "author": "Yaroslav Zolotarev",
+    "date": "2018-03-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsr",
+    "long": "art-x-seren",
+    "name": "Seren",
+    "url": "http://www.profoundium.com",
+    "author": "Inara Tabir",
+    "date": "2013-11-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qss",
+    "long": "art-x-sasxsek",
+    "name": "Sasxsek",
+    "url": "https://dana.nutter.net/conlang/sasxsek/",
+    "author": "Dana Nutter",
+    "date": "2010-01-23"
+  },
+  {
+    "source": "CLCR",
+    "short": "qst",
+    "long": "art-x-sajemtan",
+    "name": "Sajem Tan",
+    "url": "https://sajemtan.miraheze.org",
+    "author": "the Sajem Tan community",
+    "date": "2025-08-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsv",
+    "long": "art-x-slovio",
+    "name": "Slovio",
+    "url": "http://en.wikipedia.org/wiki/Slovio",
+    "author": "Mark Hučko",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsx",
+    "long": "art-x-sona",
+    "name": "Sona",
+    "url": "http://en.wikipedia.org/wiki/Sona_language_(artificial)",
+    "author": "Kenneth Searight",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsy",
+    "long": "art-x-syldavia",
+    "name": "Syldavian",
+    "url": "http://en.wikipedia.org/wiki/Syldavian",
+    "author": "Hergé",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qsz",
+    "long": "art-x-szezk",
+    "name": "Szezk",
+    "url": "http://conworkshop.com/view_language.php?l=SZE",
+    "author": "Benjamin Uden",
+    "date": "2017-09-01"
+  },
+  {
+    "source": "CLCR",
+    "short": "qta",
+    "long": "art-x-aeonian",
+    "name": "Tongue of Annunciation",
+    "url": "http://linguifex.com/wiki/Tongue_of_Annunciation",
+    "author": "B. Gian James",
+    "date": "2013-10-27"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtb",
+    "long": "art-x-viteberg",
+    "name": "Viteberger",
+    "url": "http://viteberger.tumblr.com",
+    "author": "Renato Piereck",
+    "date": "2014-11-03"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtc",
+    "long": "art-x-tcathan",
+    "name": "Tcathan",
+    "url": "https://conlang.fandom.com/wiki/Chathan",
+    "author": "Tim Pappas",
+    "date": "2019-09-20"
+  },
+  {
+    "source": "CLCR",
+    "short": "qte",
+    "long": "art-x-telerin",
+    "name": "Telerin",
+    "url": "http://en.wikipedia.org/wiki/Telerin",
+    "author": "J.R.R. Tolkien",
+    "date": "2015-05-25"
+  },
+  {
+    "source": "CLCR",
+    "short": "qth",
+    "long": "art-x-qthyngai",
+    "name": "Qþyn|gài",
+    "url": "http://www.kunstsprachen.de/s7/",
+    "author": "Henrik Theiling",
+    "date": "2023-08-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qti",
+    "long": "art-x-tiranese",
+    "name": "Tiranese",
+    "url": "http://conworkshop.info/view_language.php?l=CWS",
+    "author": "Tiffany White",
+    "date": "2016-06-24"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtj",
+    "long": "art-x-thrjotru",
+    "name": "Þrjótrunn",
+    "url": "http://www.kunstsprachen.de/s17/",
+    "author": "Henrik Theiling",
+    "date": "2023-08-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtk",
+    "long": "art-x-tirkunan",
+    "name": "Tirkunan",
+    "url": "http://www.kunstsprachen.de/s25/",
+    "author": "Henrik Theiling",
+    "date": "2023-08-18"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtl",
+    "long": "art-x-tsolyani",
+    "name": "Tsolyáni",
+    "url": "http://en.wikipedia.org/wiki/Tsoly%C3%A1ni_language",
+    "author": "M.A.R. Barker",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtm",
+    "long": "art-x-tmasare",
+    "name": "Tmaśareʔ",
+    "url": "http://tzirtzi.ipage.com/akana/index.php?title=Tma%C5%9Bare%CA%94",
+    "author": "Jan Strasser",
+    "date": "2011-09-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtn",
+    "long": "art-x-teonaht",
+    "name": "Teonaht",
+    "url": "http://en.wikipedia.org/wiki/Teonaht",
+    "author": "Sally Caves",
+    "date": "2015-03-15"
+  },
+  {
+    "source": "CLCR",
+    "short": "qto",
+    "long": "art-x-utopian",
+    "name": "Utopian",
+    "url": "https://en.wikipedia.org/wiki/Utopian_language",
+    "author": "Thomas More & Peter Giles",
+    "date": "2020-08-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtp",
+    "long": "art-x-tapissar",
+    "name": "Tapissary",
+    "url": "https://www.tapissary.net/",
+    "author": "Steven Travis",
+    "date": "2018-12-31"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtq",
+    "long": "art-x-toaq",
+    "name": "Toaq",
+    "url": "https://toaq.net/",
+    "author": "Hoemaı",
+    "date": "2023-01-01"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtr",
+    "long": "art-x-tirelat",
+    "name": "Tirelat",
+    "url": "http://www.prismnet.com/~hmiller/lang/Tirelat/index.html",
+    "author": "Herman Miller",
+    "date": "2012-10-19"
+  },
+  {
+    "source": "CLCR",
+    "short": "qts",
+    "long": "art-x-tsan",
+    "name": "Tsan",
+    "url": "http://linguifex.com/wiki/Tsan",
+    "author": "Waahlis",
+    "date": "2013-05-16"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtt",
+    "long": "art-x-tutonish",
+    "name": "Tutonish",
+    "url": "https://en.wikipedia.org/wiki/Tutonish",
+    "author": "Elias Molee",
+    "date": "2023-06-22"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtu",
+    "long": "art-x-tukitiki",
+    "name": "Tuki Tiki",
+    "url": "https://sona.pona.la/wiki/tuki_tiki",
+    "author": "ka Tumu (Ðoom Epictooþ)",
+    "date": "2024-04-11"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtv",
+    "long": "art-x-tvernel",
+    "name": "Tvern El",
+    "url": "http://www.reocities.com/Athens/4745/Glosopoeic.html",
+    "author": "Adam Walker",
+    "date": "2011-09-21"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtx",
+    "long": "art-x-tosi",
+    "name": "Tosï",
+    "url": "https://mc.nguh.org/wiki/Tos%C3%AF",
+    "author": "Iris Golub",
+    "date": "2025-01-09"
+  },
+  {
+    "source": "CLCR",
+    "short": "qty",
+    "long": "art-x-treyll",
+    "name": "Treyll",
+    "url": "https://sites.google.com/site/heylola2xconlangs/Treyll",
+    "author": "Andrea Greynolds",
+    "date": "2013-11-29"
+  },
+  {
+    "source": "CLCR",
+    "short": "qtz",
+    "long": "art-x-knasta",
+    "name": "Knašta",
+    "url": "http://corstekistan.usr.sh",
+    "author": "Ian Duncan",
+    "date": "2013-12-20"
+  }
+]
