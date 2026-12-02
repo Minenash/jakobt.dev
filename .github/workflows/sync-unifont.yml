@@ -1,0 +1,63 @@
+name: Sync Unifont
+
+on:
+  schedule:
+    # Runs once a day at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-unifont:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download latest Unifont & Unifont CSUR
+        run: |
+          mkdir -p assets/fonts
+
+          PAGE_HTML=$(curl -fsSL "https://unifoundry.com/unifont.html")
+
+          CSUR_PATH=$(printf '%s' "$PAGE_HTML" \
+            | grep -oE 'pub/unifont/[^"[:space:]]*unifont_csur-[0-9.]+\.otf' \
+            | head -n 1)
+
+          BASE_PATH=$(printf '%s' "$PAGE_HTML" \
+            | grep -oE 'pub/unifont/[^"[:space:]]*unifont-[0-9.]+\.otf' \
+            | head -n 1)
+
+          if [ -z "$CSUR_PATH" ]; then
+            echo "Could not find unifont_csur download path on unifoundry.com"
+            exit 1
+          fi
+
+          if [ -z "$BASE_PATH" ]; then
+            echo "Could not find standard unifont download path on unifoundry.com"
+            exit 1
+          fi
+
+          echo "Downloading https://unifoundry.com/$CSUR_PATH"
+          curl -fsSL "https://unifoundry.com/$CSUR_PATH" \
+            -o assets/fonts/UnifontCSUR.otf
+
+          echo "Downloading https://unifoundry.com/$BASE_PATH"
+          curl -fsSL "https://unifoundry.com/$BASE_PATH" \
+            -o assets/fonts/Unifont.otf
+
+      - name: Commit if Unifont changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add fonts/UnifontCSUR.otf fonts/Unifont.otf
+
+          if git diff --staged --quiet; then
+            echo "No Unifont updates detected."
+          else
+            git commit -m "chore: Update GNU Unifont"
+            git push
+          fi
