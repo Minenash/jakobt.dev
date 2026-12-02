@@ -20,44 +20,38 @@ jobs:
         run: |
           mkdir -p assets/fonts
 
-          PAGE_HTML=$(curl -fsSL "https://unifoundry.com/unifont.html")
+          # 1. Find the latest version directory from https://unifoundry.com/pub/unifont/
+          LATEST_VER=$(curl -fsSL "https://unifoundry.com/pub/unifont/" \
+            | grep -oE 'unifont-[0-9]+\.[0-9]+\.[0-9]+' \
+            | sort -V \
+            | tail -n 1)
 
-          CSUR_PATH=$(printf '%s' "$PAGE_HTML" \
-            | grep -oE 'pub/unifont/[^"[:space:]]*unifont_csur-[0-9.]+\.otf' \
-            | head -n 1)
-
-          BASE_PATH=$(printf '%s' "$PAGE_HTML" \
-            | grep -oE 'pub/unifont/[^"[:space:]]*unifont-[0-9.]+\.otf' \
-            | head -n 1)
-
-          if [ -z "$CSUR_PATH" ]; then
-            echo "Could not find unifont_csur download path on unifoundry.com"
+          if [ -z "$LATEST_VER" ]; then
+            echo "Could not determine latest Unifont version from /pub/unifont/"
             exit 1
           fi
 
-          if [ -z "$BASE_PATH" ]; then
-            echo "Could not find standard unifont download path on unifoundry.com"
+          echo "Latest version detected: $LATEST_VER"
+          BUILD_DIR="https://unifoundry.com/pub/unifont/${LATEST_VER}/font-builds"
+
+          # 2. Check the font-builds directory for exact filenames (.otf or .ttf)
+          DIR_HTML=$(curl -fsSL "${BUILD_DIR}/")
+
+          CSUR_FILE=$(printf '%s' "$DIR_HTML" \
+            | grep -oE 'unifont_csur-[0-9.]+\.(otf|ttf)' \
+            | head -n 1)
+
+          BASE_FILE=$(printf '%s' "$DIR_HTML" \
+            | grep -oE 'unifont-[0-9.]+\.(otf|ttf)' \
+            | head -n 1)
+
+          if [ -z "$CSUR_FILE" ] || [ -z "$BASE_FILE" ]; then
+            echo "Could not find font files in ${BUILD_DIR}/"
             exit 1
           fi
 
-          echo "Downloading https://unifoundry.com/$CSUR_PATH"
-          curl -fsSL "https://unifoundry.com/$CSUR_PATH" \
-            -o assets/fonts/UnifontCSUR.otf
+          echo "Downloading ${BUILD_DIR}/${CSUR_FILE}"
+          curl -fsSL "${BUILD_DIR}/${CSUR_FILE}" -o fonts/Unifont/UnifontCSUR.otf
 
-          echo "Downloading https://unifoundry.com/$BASE_PATH"
-          curl -fsSL "https://unifoundry.com/$BASE_PATH" \
-            -o assets/fonts/Unifont.otf
-
-      - name: Commit if Unifont changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add fonts/UnifontCSUR.otf fonts/Unifont.otf
-
-          if git diff --staged --quiet; then
-            echo "No Unifont updates detected."
-          else
-            git commit -m "chore: Update GNU Unifont"
-            git push
-          fi
+          echo "Downloading ${BUILD_DIR}/${BASE_FILE}"
+          curl -fsSL "${BUILD_DIR}/${BASE_FILE}" -o fonts/Unifont/Unifont.otf
