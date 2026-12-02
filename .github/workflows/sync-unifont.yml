@@ -18,7 +18,13 @@ jobs:
 
       - name: Download latest Unifont & Unifont CSUR
         run: |
-          mkdir -p assets/fonts
+          if [ -e fonts ] && [ ! -d fonts ]; then
+            rm -f fonts
+          fi
+          if [ -e fonts/Unifont ] && [ ! -d fonts/Unifont ]; then
+            rm -f fonts/Unifont
+          fi
+          mkdir -p fonts/Unifont
 
           # 1. Find the latest version directory from https://unifoundry.com/pub/unifont/
           LATEST_VER=$(curl -fsSL "https://unifoundry.com/pub/unifont/" \
@@ -51,7 +57,24 @@ jobs:
           fi
 
           echo "Downloading ${BUILD_DIR}/${CSUR_FILE}"
-          curl -fsSL "${BUILD_DIR}/${CSUR_FILE}" -o fonts/Unifont/UnifontCSUR.otf
+          curl -fsSL "${BUILD_DIR}/${CSUR_FILE}" -o "${RUNNER_TEMP}/UnifontCSUR.otf"
 
           echo "Downloading ${BUILD_DIR}/${BASE_FILE}"
-          curl -fsSL "${BUILD_DIR}/${BASE_FILE}" -o fonts/Unifont/Unifont.otf
+          curl -fsSL "${BUILD_DIR}/${BASE_FILE}" -o "${RUNNER_TEMP}/Unifont.otf"
+
+          mv -f "${RUNNER_TEMP}/UnifontCSUR.otf" fonts/Unifont/UnifontCSUR.otf
+          mv -f "${RUNNER_TEMP}/Unifont.otf" fonts/Unifont/Unifont.otf
+
+      - name: Commit if Unifont changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add fonts/Unifont/UnifontCSUR.otf fonts/Unifont/Unifont.otf
+
+          if git diff --staged --quiet; then
+            echo "No Unifont updates detected."
+          else
+            git commit -m "chore: update GNU Unifont and Unifont CSUR"
+            git push
+          fi
