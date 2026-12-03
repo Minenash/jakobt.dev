@@ -220,8 +220,8 @@
       #clcrMapTable .pua-map-table thead th:first-child { position: static !important; }
       #bmpChartTable .pua-map-table thead th:first-child,
       #smpChartTable .pua-map-table thead th:first-child { position: sticky !important; left: 0 !important; top: auto !important; z-index: 20 !important; }
-      #charmapGridScrollWrap { max-height: calc(100dvh - var(--cm-thead-top, 300px) - 16px); overflow-y: auto !important; }
-      #charmapGridTable thead th { position: sticky !important; top: 0 !important; z-index: 15 !important; }
+      #charmapGridScrollWrap { max-height: none; overflow-y: visible !important; }
+      #charmapGridTable thead th { position: sticky !important; z-index: 15 !important; }
       #charmapGridTable thead th:first-child { left: 0 !important; z-index: 20 !important; }
     }
     @media (max-width: 639px) {
@@ -1344,7 +1344,7 @@
 
   <!-- PUA Map Floating Hover Card -->
   <div id="puaHoverCard" style="max-width: calc(100vw - 1.5rem);" class="hidden fixed z-50 pointer-events-none w-80 rounded-2xl border border-stone-200 dark:border-[#383833] bg-white/95 dark:bg-[#1a1a18]/95 backdrop-blur-md p-4 shadow-xl"></div>
-  <div id="clcrHoverCard" class="fixed z-50 pointer-events-none w-80 space-y-2.5 hidden"></div>
+  <div id="clcrHoverCard" style="max-width: calc(100vw - 1.5rem);" class="fixed z-50 pointer-events-none w-80 space-y-2.5 hidden"></div>
 
   <!-- Floating Go to Top Button -->
   <button type="button" id="scrollTopBtn" aria-label="Go to top" title="Go to top" class="fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all hidden">
@@ -2832,15 +2832,15 @@
       let html = `<table class="w-full border-collapse text-xs">
         <thead>
           <tr class="border-b border-stone-200 dark:border-[#2e2e2a] bg-stone-50/70 dark:bg-[#22221f] text-slate-500 dark:text-stone-400">
-            <th class="py-2.5 px-3 text-left font-semibold sticky left-0 bg-stone-50 dark:bg-[#1a1a18]">Script (Size)</th>
-            ${MATRIX_FONTS.map((f) => `<th class="py-2.5 px-2 text-center font-semibold min-w-[82px]">${f}</th>`).join("")}
+            <th class="py-2.5 px-2 sm:px-3 text-left font-semibold sticky left-0 bg-stone-50 dark:bg-[#1a1a18] w-[120px] sm:w-auto max-w-[120px] sm:max-w-none">Script (Size)</th>
+            ${MATRIX_FONTS.map((f) => `<th class="py-2.5 px-1 sm:px-2 text-center font-semibold min-w-[50px] sm:min-w-[82px]">${f}</th>`).join("")}
           </tr>
         </thead>
         <tbody class="divide-y divide-stone-100 dark:divide-[#2e2e2a]">`;
 
       for (const s of rows) {
         html += `<tr class="hover:bg-stone-50 dark:hover:bg-[#262623]">
-          <td class="py-2 px-3 font-medium text-slate-900 dark:text-white sticky left-0 bg-white dark:bg-[#1a1a18] whitespace-nowrap">
+          <td class="py-2 px-2 sm:px-3 font-medium text-slate-900 dark:text-white sticky left-0 bg-white dark:bg-[#1a1a18] w-[120px] sm:w-auto max-w-[120px] sm:max-w-none whitespace-normal sm:whitespace-nowrap leading-snug">
             <button type="button" data-open-script="${s.id}" class="hover:text-emerald-600 dark:hover:text-emerald-400 text-left">
               ${s.name}
             </button>
@@ -2857,7 +2857,7 @@
           } else if (count > 0) {
             cls = "bg-rose-100/75 dark:bg-rose-900/35 text-rose-700 dark:text-rose-300";
           }
-          html += `<td class="py-1.5 px-2 text-center font-mono text-[11px] ${cls}" title="${f}: ${count}/${s.usedCount} (${pct}%)">
+          html += `<td class="py-1.5 px-1 sm:px-2 text-center font-mono text-[10px] sm:text-[11px] ${cls}" title="${f}: ${count}/${s.usedCount} (${pct}%)">
             ${count === 0 ? "—" : `${count} (${pct}%)`}
           </td>`;
         }
@@ -6941,21 +6941,42 @@
     });
 
     const clcrHoverCard = document.getElementById("clcrHoverCard");
-    document.getElementById("clcrMapTable").addEventListener("mouseover", (e) => {
-      const silBtn = e.target.closest("[data-clcr-sil]");
-      const btn = e.target.closest("[data-clcr-code]");
-      const targetBtn = silBtn || btn;
-      if (!targetBtn) { clcrHoverCard.classList.add("hidden"); return; }
+    function scrollToClcrRow(targetCode) {
+      if (!targetCode) return;
+      let row = findClcrRowElement(targetCode);
+      if (!row) {
+        clcrSearch = "";
+        clcrSource = "all";
+        clcrUcsurFilter = "all";
+        document.getElementById("clcrSearchInput").value = "";
+        document.getElementById("clcrClearSearchBtn").classList.add("hidden");
+        document.getElementById("clcrSourceFilter").value = "all";
+        document.getElementById("clcrUcsurFilter").value = "all";
+        renderClcrTable();
+        row = findClcrRowElement(targetCode);
+      }
+      if (row) {
+        row.scrollIntoView({ behavior: "smooth", block: "center" });
+        row.classList.add("bg-emerald-50", "dark:bg-emerald-950/40");
+        setTimeout(() => row.classList.remove("bg-emerald-50", "dark:bg-emerald-950/40"), 1800);
+      }
+    }
 
+    function showClcrHoverCardForTarget(targetBtn, clickableTitle = false) {
+      const silBtn = targetBtn.hasAttribute("data-clcr-sil") ? targetBtn : null;
       let info;
       if (silBtn) {
         const d = CLCR_DATA.find((x) => x.source === "SIL" && x.short === silBtn.dataset.clcrSil);
-        if (!d) { clcrHoverCard.classList.add("hidden"); return; }
+        if (!d) { clcrHoverCard.classList.add("hidden"); return false; }
         info = { status: "sil", active: d, withdrawn: null };
       } else {
-        info = getClcrSlotInfo(btn.dataset.clcrCode);
-        if (info.status === "free") { clcrHoverCard.classList.add("hidden"); return; }
+        info = getClcrSlotInfo(targetBtn.dataset.clcrCode);
+        if (info.status === "free") { clcrHoverCard.classList.add("hidden"); return false; }
       }
+
+      const targetCode = silBtn
+        ? silBtn.dataset.clcrSil
+        : ((info.active && info.active.short) || (info.withdrawn && (info.withdrawn.clcr || info.withdrawn.short)));
 
       const renderLangCard = (d, label, badgeCls, isGraduatedCard = false) => {
         const addedDate = isGraduatedCard
@@ -6965,10 +6986,14 @@
         const dateParts = [];
         if (addedDate) dateParts.push(`Added: ${escapeHtmlText(addedDate)}`);
         if (isGraduatedCard && d.withdrawn) dateParts.push(`Graduated: ${escapeHtmlText(d.withdrawn)}`);
+        const jumpCode = d.clcr || d.short || targetCode;
+        const titleHtml = clickableTitle
+          ? `<button type="button" data-clcr-jump="${escapeHtmlText(jumpCode)}" class="font-semibold text-slate-900 dark:text-white leading-snug text-left hover:text-emerald-600 dark:hover:text-emerald-400 underline decoration-emerald-500/50 underline-offset-2">${escapeHtmlText(d.name)} →</button>`
+          : `<h3 class="font-semibold text-slate-900 dark:text-white leading-snug">${escapeHtmlText(d.name)}</h3>`;
         return `
           <div class="rounded-2xl border border-stone-200 dark:border-[#383833] bg-white/95 dark:bg-[#1a1a18]/95 backdrop-blur-md p-4 shadow-xl">
             <div class="flex items-start justify-between gap-2">
-              <h3 class="font-semibold text-slate-900 dark:text-white leading-snug">${escapeHtmlText(d.name)}</h3>
+              ${titleHtml}
               <span class="shrink-0 px-2 py-0.5 text-[11px] font-medium rounded-full ${badgeCls}">${label}</span>
             </div>
             ${d.author ? `<div class="mt-1 text-xs text-slate-500 dark:text-stone-400">${escapeHtmlText(d.author)}</div>` : ""}
@@ -6997,13 +7022,15 @@
       const primaryCode = (info.active && info.active.short) || (info.withdrawn && info.withdrawn.short);
       const ucsurMatches = findUcsurScriptsForClcr(primaryCode);
       for (const s of ucsurMatches) {
-        body += `<div class="rounded-2xl border border-stone-200 dark:border-[#383833] bg-white/95 dark:bg-[#1a1a18]/95 backdrop-blur-md p-4 shadow-xl">${buildRegistryCardHtml(s, false, false)}</div>`;
+        body += `<div class="rounded-2xl border border-stone-200 dark:border-[#383833] bg-white/95 dark:bg-[#1a1a18]/95 backdrop-blur-md p-4 shadow-xl">${buildRegistryCardHtml(s, false, clickableTitle)}</div>`;
       }
 
+      clcrHoverCard.classList.toggle("pointer-events-none", !clickableTitle);
+      clcrHoverCard.classList.toggle("pointer-events-auto", clickableTitle);
       clcrHoverCard.innerHTML = body;
       clcrHoverCard.classList.remove("hidden");
       const rect = targetBtn.getBoundingClientRect();
-      const cardW = 320;
+      const cardW = Math.min(320, window.innerWidth - 24);
       const cardH = clcrHoverCard.offsetHeight || 180;
       let left = rect.left + rect.width / 2 - cardW / 2;
       left = Math.max(12, Math.min(left, window.innerWidth - cardW - 12));
@@ -7011,40 +7038,53 @@
       if (top + cardH > window.innerHeight - 12) top = Math.max(12, rect.top - cardH - 8);
       clcrHoverCard.style.left = `${left}px`;
       clcrHoverCard.style.top = `${top}px`;
+      return true;
+    }
+
+    document.getElementById("clcrMapTable").addEventListener("pointerover", (e) => {
+      if (e.pointerType === "touch" || isTouchMapMode()) return;
+      const targetBtn = e.target.closest("[data-clcr-sil]") || e.target.closest("[data-clcr-code]");
+      if (!targetBtn) { clcrHoverCard.classList.add("hidden"); return; }
+      showClcrHoverCardForTarget(targetBtn, false);
     });
     document.getElementById("clcrMapTable").addEventListener("mouseleave", () => {
+      if (isTouchMapMode()) return;
       clcrHoverCard.classList.add("hidden");
     });
 
     document.getElementById("clcrMapTable").addEventListener("click", (e) => {
+      const targetBtn = e.target.closest("[data-clcr-sil]") || e.target.closest("[data-clcr-code]");
+      if (!targetBtn) {
+        clcrHoverCard.classList.add("hidden");
+        return;
+      }
+      if (isTouchMapMode()) {
+        e.stopPropagation();
+        showClcrHoverCardForTarget(targetBtn, true);
+        return;
+      }
       clcrHoverCard.classList.add("hidden");
-      const silBtn = e.target.closest("[data-clcr-sil]");
-      const btn = e.target.closest("[data-clcr-code]");
       let targetCode = null;
-      if (silBtn) {
-        targetCode = silBtn.dataset.clcrSil;
-      } else if (btn) {
-        const info = getClcrSlotInfo(btn.dataset.clcrCode);
+      if (targetBtn.hasAttribute("data-clcr-sil")) {
+        targetCode = targetBtn.dataset.clcrSil;
+      } else {
+        const info = getClcrSlotInfo(targetBtn.dataset.clcrCode);
         if (info.status === "free") return;
         targetCode = (info.active && info.active.short) || (info.withdrawn && (info.withdrawn.clcr || info.withdrawn.short));
       }
-      if (!targetCode) return;
-      let row = findClcrRowElement(targetCode);
-      if (!row) {
-        clcrSearch = "";
-        clcrSource = "all";
-        clcrUcsurFilter = "all";
-        document.getElementById("clcrSearchInput").value = "";
-        document.getElementById("clcrClearSearchBtn").classList.add("hidden");
-        document.getElementById("clcrSourceFilter").value = "all";
-        document.getElementById("clcrUcsurFilter").value = "all";
-        renderClcrTable();
-        row = findClcrRowElement(targetCode);
+      scrollToClcrRow(targetCode);
+    });
+
+    clcrHoverCard.addEventListener("click", (e) => {
+      const jumpBtn = e.target.closest("[data-clcr-jump]");
+      if (jumpBtn) {
+        clcrHoverCard.classList.add("hidden");
+        scrollToClcrRow(jumpBtn.dataset.clcrJump);
       }
-      if (row) {
-        row.scrollIntoView({ behavior: "smooth", block: "center" });
-        row.classList.add("bg-emerald-50", "dark:bg-emerald-950/40");
-        setTimeout(() => row.classList.remove("bg-emerald-50", "dark:bg-emerald-950/40"), 1800);
+    });
+    document.addEventListener("click", (e) => {
+      if (!clcrHoverCard.classList.contains("hidden") && !e.target.closest("#clcrHoverCard") && !e.target.closest("#clcrMapTable")) {
+        clcrHoverCard.classList.add("hidden");
       }
     });
 
